@@ -2,7 +2,17 @@
 
 A Manifest V3 browser extension for selecting a range of messages in an AI conversation and exporting the selected range as ordered, high-resolution visual content.
 
-> **Project status:** Early development / experimental
+> **Project status:** Active prototype with a working vertical slice.
+
+## Current Status
+
+**Working:** message-range selection, viewport capture, conversation-column cropping, local preview, and PNG export workflows.
+
+**In progress:** semantic slicing, multi-column overlap correction, ZIP/PDF export, and broader site adapters.
+
+**Tested on:** Chromium-based browsers such as Chrome and Brave; exact browser-version coverage is still being expanded.
+
+**Known limitations:** the current prototype focuses on ChatGPT, Chromium-based browsers, and local PNG workflows. Advanced semantic slicing and some export formats are not yet complete.
 
 ## Problem
 
@@ -149,6 +159,17 @@ Add automated quality checks:
 
 ## Install dependencies
 
-```bash
+```shell
 npm ci
 ```
+
+## Quick Start
+
+After installing dependencies, run the project checks:
+
+```shell
+npm run check
+npm run build
+```
+
+The extension can then be loaded as an unpacked extension from the generated build directory in a Chromium-based browser. The project processes captures locally and does not require a backend service.
